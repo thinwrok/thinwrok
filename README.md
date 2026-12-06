@@ -16,15 +16,16 @@ Trabalho com dados e integrações em produção: bancos de dados, BI, DevOps e 
 |---|---|---|
 | **dbSlice** | Replicação, migração e sincronização de tabelas entre bancos de dados. | [dbslice.net](https://dbslice.net) · [exemplos de jobs](https://github.com/thinwork/dbslice_Jobs) |
 | **ZeroDLQ** | Registra, agrupa e acompanha falhas de integração (dead letter queue). | [zerodlq.com](https://zerodlq.com) · [SDKs](https://github.com/thinwrok/zerodlq_sdk) |
-| **GateTK** | Controle, observabilidade e governança de tráfego de APIs. *Em preparação.* | [SDK](https://github.com/thinwrok/gatetk_sdk) |
+| **gateTK** | API gateway self-hosted: controle, observabilidade e governança do tráfego de APIs. Em produção há 6 anos. | [gatetk.com](https://gatetk.com) · [SDK](https://github.com/thinwrok/gatetk_sdk) |
 
 ## Código aberto
 
 | Repositório | Descrição | Comunidade |
 |---|---|---|
 | [**zerodlq_sdk**](https://github.com/thinwrok/zerodlq_sdk) | SDKs do ZeroDLQ em várias linguagens (API v1). Apache-2.0. | [Contributors](https://github.com/thinwrok/zerodlq_sdk/graphs/contributors) · [Issues](https://github.com/thinwrok/zerodlq_sdk/issues) |
-| [**gatetk_sdk**](https://github.com/thinwrok/gatetk_sdk) | SDK do GateTK. *Em preparação.* | [Contributors](https://github.com/thinwrok/gatetk_sdk/graphs/contributors) · [Issues](https://github.com/thinwrok/gatetk_sdk/issues) |
-| [**terraform**](https://github.com/thinwrok/terraform) | Infraestrutura como código com Terraform. *Em preparação.* | [Contributors](https://github.com/thinwrok/terraform/graphs/contributors) · [Issues](https://github.com/thinwrok/terraform/issues) |
+| [**gatetk_sdk**](https://github.com/thinwrok/gatetk_sdk) | SDK do gateTK. *Em preparação.* Apache-2.0. | [Contributors](https://github.com/thinwrok/gatetk_sdk/graphs/contributors) · [Issues](https://github.com/thinwrok/gatetk_sdk/issues) |
+| [**terraform**](https://github.com/thinwrok/terraform) | Módulo Terraform de rede e cluster OKE Basic na Oracle Cloud, com exemplo. Apache-2.0. | [Contributors](https://github.com/thinwrok/terraform/graphs/contributors) · [Issues](https://github.com/thinwrok/terraform/issues) |
+| [**start**](https://github.com/thinwrok/start) | Scripts para preparar Ubuntu 24.04 LTS: ferramentas, pt-BR, Zsh, cron e VPS para aaPanel. Apache-2.0. | [Contributors](https://github.com/thinwrok/start/graphs/contributors) · [Issues](https://github.com/thinwrok/start/issues) |
 | [**dockerfiles**](https://github.com/thinwrok/dockerfiles) | Exemplos de Dockerfile para estudo. | [Contributors](https://github.com/thinwrok/dockerfiles/graphs/contributors) |
 
 ## Contribua
